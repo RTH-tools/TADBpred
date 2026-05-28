@@ -1,0 +1,13 @@
+DomainCaller_download_from_3D_Genome_Browser:
+54 DomainCaller dataset directly downloaded from 3D Genome Browser
+
+DomainCaller:
+29 DomainCaller dataset after removing samples and then into similar format
+
+InsulationScore_download_from_4DN_Data_Portal:
+17 InsulationScore dataset directly downloaded from 4DN Data Portal
+All the files are identified using 5 kb resolution
+The files identified using 10 kb are removed at the begining
+
+InsulationScore:
+The boundaries in chrom Y are removed

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software or its datasets, please cite it as below."
+type: software
+title: "TADBpred"
+authors:
+  - family-names: "Sun"
+    given-names: "Ying"
+  - family-names: "Jensen"
+    given-names: "Lars Juhl"
+  - family-names: "Tommerup"
+    given-names: "Niels"
+  - family-names: "Gorodkin"
+    given-names: "Jan"
+
+# PRIMARY CITATION: Tool prediction pipeline
+preferred-citation:
+  type: article
+  title: "Integrating heterogeneity into topologically associating domain boundary prediction in large genomic context in human"
+  status: submitted
+  authors:
+    - family-names: "Sun"
+      given-names: "Ying"
+    - family-names: "Jensen"
+      given-names: "Lars Juhl"
+    - family-names: "Tommerup"
+      given-names: "Niels"
+    - family-names: "Gorodkin"
+      given-names: "Jan"
+
+# CONDITIONAL CITATION: Dataset or Merging Pipeline
+references:
+  - type: article
+    title: "Systematical evaluation of the heterogeneity of topologically associating domain boundaries in large genomic context in human"
+    status: submitted
+    authors:
+      - family-names: "Sun"
+        given-names: "Ying"
+      - family-names: "Tommerup"
+        given-names: "Niels"
+      - family-names: "Jensen"
+        given-names: "Lars Juhl"
+      - family-names: "Gorodkin"
+        given-names: "Jan"
+

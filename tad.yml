@@ -1,0 +1,23 @@
+name: tad
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - bedtools=2.31.*
+  - bioconda::jellyfish=2.2.*
+  - pip
+  - pip:
+      - bioframe==0.7.*
+      - fuzzy-c-means==1.6.*
+      - hdbscan==0.8.*
+      - matplotlib==3.7.*
+      - pandas==2.0.*
+      - pybigwig==0.3.*
+      - scikit-learn==0.24.*
+      - scipy==1.10.*
+      - seaborn==0.13.*
+      - shap==0.44.*
+      - statsmodels==0.14.*
+      - xgboost==2.0.*
+prefix: /home/users/sun_ying/.conda/envs/tad

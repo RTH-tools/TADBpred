@@ -1,0 +1,14 @@
+To process the files downloaded from 3D Genome Browser,
+We provide a file remove.list to remove TAD sample in this list.
+
+Some formats are different compared other files in this folder.
+We used format_file.sh to preprossing the files into similar format.
+
+Overall do following things:
+1. remove cancer cell-lines, replicates and samples with different time points and special treatments
+2. remove chr24
+3. transform chr23 to chrX
+
+Note: A weird TADs:
+in NHEK_Rao_2014-raw_TADs.txt:chr12     132840000       0
+Then I change it by myself : chr12      132840000       133275309
